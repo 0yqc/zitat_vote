@@ -1,0 +1,34 @@
+body {
+	background-color: #000000;
+	color: #ffffff;
+	font-family: serif;
+}
+
+div.option {
+	background-color: #404040;
+	width: calc(100vw - 32px);
+	height: calc(50vh - 24px);
+	border-radius: 4px;
+	box-shadow: #808080 6px 6px 0;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+}
+
+div.option .zitat {
+	text-align: center;
+	font-size: 1.5em
+}
+
+#option1 {
+	position: absolute;
+	left: 16px;
+	top: 16px;
+}
+
+#option2 {
+	position: absolute;
+	left: 16px;
+	top: calc(50vh + 8px);
+}
